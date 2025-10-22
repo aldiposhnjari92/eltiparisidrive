@@ -894,6 +894,87 @@ const pyetje: Test[] = [
         ],
         correctAnswer: 1,
         image: "/assets/images/test-2/pyetje-6.jpeg",
+      },
+      {
+        id: 7,
+        question: "Nje shofer dredhon shume rruges kur nget makinen pasi ka pire alkohol.Promiliteti i alkoholit ne gjakun e tij eshte me pak se 0.2 promile.A mundet te denohet ai per ngarje ne gjendje te dehur?",
+        options: [
+          "Jo",
+          "Po,ne te gjitha rrethanat e ketilla",
+          "Po,por vetem nese shkakton aksident"
+        ],
+        correctAnswer: 1,
+        image: null,
+      },
+      {
+        id: 8,
+        question: "Po afroheni ne nje udhekryq ku nje autokolone ushtarake po ju nderpret rrugen.A keni te drejte te kaloni udhekryqin duke shfrytezuar hapesirat ndermjet autokolones?",
+        options: [
+          "Po,vetem nese polici ushtarak ne udhekryq me jep shenje kalimi",
+          "Po,vetem nese polici rrugor me jep shenje kalimi",
+          "Po.por vetem nese kaloj pa e penguar autokolonen",
+          "Jo,me duhet te pres qe e gjithe autokolona te kaloj e para"
+        ],
+        correctAnswer: 3,
+        image: null,
+      },
+      {
+        id: 9,
+        question: "Vetem 2 nga 10 kembesore mbeten gjalle nese perplasen nga nje veture me 50 km/h.Sa kembesore do mbijetonin nese do perplaseshin nga nje veture me 30km/h?",
+        options: [
+          "3 nga 10",
+          "6 nga 10",
+          "9 nga 10",
+          "7 nga 10"
+        ],
+        correctAnswer: 2,
+        image: null,
+      },
+      {
+        id: 10,
+        question: "Si quhet distanca qe nga momenti qe keni konstatuar rrezikun deri sa te ndaloni plotesisht makinen tuaj?",
+        options: [
+          "Distanca e ndalimit",
+          "Distanca e frenimit",
+          "Distanca e reagimit"
+        ],
+        correctAnswer: 0,
+        image: null,
+      },
+      {
+        id: 11,
+        question: "Nje shofer ka ne veture shoket e tij te cilet e nxisin qe ai te ngasi me shpejt.Drejtuesi e rrit shpejtesine dhe del aksidentalisht nga rruga.Kush mba pergjegjesi juridike ne kete rast?",
+        options: [
+          "Pronari i makines",
+          "Pasagjeret qe kane patente",
+          "Te gjithe qe udhetojne me kete makine",
+          "Vetem une"
+        ],
+        correctAnswer: 3,
+        image: null,
+      },
+      {
+        id: 12,
+        question: "Po te shesesh makinen tek nje person privat,kush duhet te nenshkruaj fletedeklarimin e nderrimit te pronesise?",
+        options: [
+          "Vetem bleresi",
+          "Te dy, shitesi dhe bleresi",
+          "Vetem shitesi"
+        ],
+        correctAnswer: 1,
+        image: null,
+      },
+      {
+        id: 13,
+        question: "Sa lejohet te jete gjeresia maksimale e nje automjeti personal kur qarkullon ne nje rruge publike?",
+        options: [
+          "240 cm",
+          "280 cm",
+          "260 cm",
+          "220 cm"
+        ],
+        correctAnswer: 2,
+        image: null,
       }
     ]
   }
