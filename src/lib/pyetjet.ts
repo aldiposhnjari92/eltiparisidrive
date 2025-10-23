@@ -816,7 +816,7 @@ const pyetje: Test[] = [
           "450m",
           "600m"
         ],
-        correctAnswer: 3,
+        correctAnswer: 2,
         image: null,
       },
     ],
